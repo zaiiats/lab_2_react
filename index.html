@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Олександр Zaiiats - Резюме</title>
+    <script>
+      const currentHour = new Date().getHours();
+      if (currentHour < 7 || currentHour >= 21) {
+        document.documentElement.classList.add("dark");
+        document.documentElement.style.backgroundColor = "#0f172a";
+      } else {
+        document.documentElement.style.backgroundColor = "#ffffff";
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
